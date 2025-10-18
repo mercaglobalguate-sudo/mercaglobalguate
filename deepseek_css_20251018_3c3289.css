@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --azul-principal: #1E3A8A;
+    --azul-secundario: #3730A3;
+    --verde-accent: #10B981;
+    --verde-hover: #059669;
+    --dorado: #F59E0B;
+    --gris-oscuro: #374151;
+    --gris-medio: #6B7280;
+    --gris-claro: #F8FAFC;
+    --blanco: #FFFFFF;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--gris-oscuro);
+    background-color: var(--gris-claro);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Todo tu CSS aquí */
+/* ... (todo el código CSS que teníamos) */
